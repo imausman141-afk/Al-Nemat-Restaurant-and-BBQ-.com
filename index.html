@@ -1,0 +1,1520 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Al Nemat Restaurant and BBQ - Authentic BBQ in Multan</title>
+    <meta name="robots" content="index, follow">
+    <meta name="description" content="Savor authentic BBQ flavors at Al Nemat Restaurant and BBQ in Gulgasht Colony, Multan. Dine-in, takeout, and delivery of traditional desi BBQ, karahi, pizza, and fast food.">
+    <meta name="keywords" content="BBQ restaurant Multan, Al Nemat, authentic desi food, takeout, delivery, Gulgasht Colony">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #c52a1a;
+            --primary-dark: #9c1f13;
+            --secondary: #f8a72d;
+            --accent: #d97706;
+            --light: #fef3e2;
+            --dark: #2c1810;
+            --gray: #6b7280;
+            --light-bg: #ffffff;
+            --dark-bg: #1a120b;
+            --card-light: #ffffff;
+            --card-dark: #2c1810;
+            --text-light: #2c1810;
+            --text-dark: #fef3e2;
+            --shadow: rgba(0, 0, 0, 0.1);
+            --transition: all 0.3s ease;
+            --border-radius: 12px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.6;
+            overflow-x: hidden;
+            background-color: var(--light-bg);
+            color: var(--text-light);
+            transition: var(--transition);
+        }
+
+        body.dark-mode {
+            background-color: var(--dark-bg);
+            color: var(--text-dark);
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Navigation */
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            padding: 20px 0;
+            background-color: rgba(255, 255, 255, 0.95);
+            box-shadow: 0 4px 20px var(--shadow);
+            z-index: 1000;
+            transition: var(--transition);
+        }
+
+        body.dark-mode .navbar {
+            background-color: rgba(26, 18, 11, 0.95);
+        }
+
+        .navbar .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            text-decoration: none;
+        }
+
+        .logo-img {
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 24px;
+            font-weight: 700;
+        }
+
+        .logo-text {
+            font-family: 'Playfair Display', serif;
+            font-weight: 600;
+            font-size: 24px;
+            color: var(--dark);
+        }
+
+        body.dark-mode .logo-text {
+            color: var(--light);
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 30px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--dark);
+            font-weight: 500;
+            position: relative;
+            padding: 5px 0;
+            transition: var(--transition);
+        }
+
+        body.dark-mode .nav-links a {
+            color: var(--light);
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: var(--primary);
+            transition: width 0.3s ease;
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary);
+        }
+
+        .theme-toggle {
+            background: none;
+            border: none;
+            font-size: 24px;
+            color: var(--dark);
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        body.dark-mode .theme-toggle {
+            color: var(--light);
+        }
+
+        .theme-toggle:hover {
+            color: var(--primary);
+            transform: rotate(30deg);
+        }
+
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 24px;
+            color: var(--dark);
+            cursor: pointer;
+        }
+
+        body.dark-mode .mobile-menu-btn {
+            color: var(--light);
+        }
+
+        /* Hero Section */
+        .hero {
+            min-height: 100vh;
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('https://images.unsplash.com/photo-1544025162-d76694265947?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2069&q=80');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            display: flex;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-content {
+            max-width: 800px;
+            color: white;
+            animation: fadeInUp 1s ease;
+        }
+
+        .hero h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 4rem;
+            margin-bottom: 20px;
+            color: white;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+            opacity: 0.9;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            padding: 15px 30px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            transition: var(--transition);
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn-primary {
+            background-color: var(--primary);
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background-color: var(--primary-dark);
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(197, 42, 26, 0.3);
+        }
+
+        .btn-secondary {
+            background-color: transparent;
+            color: white;
+            border: 2px solid white;
+        }
+
+        .btn-secondary:hover {
+            background-color: white;
+            color: var(--dark);
+            transform: translateY(-3px);
+        }
+
+        /* Section Styles */
+        section {
+            padding: 100px 0;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .section-title h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            color: var(--dark);
+            position: relative;
+            display: inline-block;
+            padding-bottom: 15px;
+        }
+
+        body.dark-mode .section-title h2 {
+            color: var(--light);
+        }
+
+        .section-title h2::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 4px;
+            background-color: var(--primary);
+            border-radius: 2px;
+        }
+
+        /* About Section */
+        .about-content {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 50px;
+            align-items: center;
+        }
+
+        .about-text {
+            animation: fadeInLeft 1s ease;
+        }
+
+        .about-text h3 {
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+            color: var(--primary);
+        }
+
+        .about-text p {
+            margin-bottom: 20px;
+            color: var(--gray);
+        }
+
+        body.dark-mode .about-text p {
+            color: #ccc;
+        }
+
+        .about-image {
+            animation: fadeInRight 1s ease;
+        }
+
+        .about-image img {
+            width: 100%;
+            border-radius: var(--border-radius);
+            box-shadow: 0 15px 30px var(--shadow);
+        }
+
+        /* Services Section */
+        .services {
+            background-color: #f9f5f0;
+        }
+
+        body.dark-mode .services {
+            background-color: #241910;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+
+        .service-card {
+            background-color: var(--card-light);
+            border-radius: var(--border-radius);
+            padding: 40px 30px;
+            text-align: center;
+            box-shadow: 0 10px 30px var(--shadow);
+            transition: var(--transition);
+            animation: fadeInUp 0.8s ease;
+        }
+
+        body.dark-mode .service-card {
+            background-color: var(--card-dark);
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+        }
+
+        .service-icon {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            color: white;
+            font-size: 32px;
+        }
+
+        .service-card h3 {
+            margin-bottom: 15px;
+            color: var(--dark);
+        }
+
+        body.dark-mode .service-card h3 {
+            color: var(--light);
+        }
+
+        /* Menu Section */
+        .menu-container {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .menu-link {
+            display: block;
+            text-align: center;
+            background-color: var(--primary);
+            color: white;
+            padding: 20px;
+            border-radius: var(--border-radius);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.2rem;
+            margin-top: 30px;
+            transition: var(--transition);
+        }
+
+        .menu-link:hover {
+            background-color: var(--primary-dark);
+            transform: scale(1.02);
+        }
+
+        .menu-categories {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin-bottom: 40px;
+        }
+
+        .category-btn {
+            padding: 12px 25px;
+            background-color: transparent;
+            border: 2px solid var(--primary);
+            color: var(--primary);
+            border-radius: 50px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .category-btn.active,
+        .category-btn:hover {
+            background-color: var(--primary);
+            color: white;
+        }
+
+        .menu-items {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .menu-item {
+            background-color: var(--card-light);
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            box-shadow: 0 10px 20px var(--shadow);
+            transition: var(--transition);
+            animation: fadeIn 0.8s ease;
+        }
+
+        body.dark-mode .menu-item {
+            background-color: var(--card-dark);
+        }
+
+        .menu-item:hover {
+            transform: translateY(-10px);
+        }
+
+        .menu-item-img {
+            height: 200px;
+            width: 100%;
+            background-size: cover;
+            background-position: center;
+        }
+
+        .menu-item-content {
+            padding: 20px;
+        }
+
+        .menu-item-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 10px;
+        }
+
+        .menu-item h3 {
+            color: var(--dark);
+        }
+
+        body.dark-mode .menu-item h3 {
+            color: var(--light);
+        }
+
+        .price {
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 1.2rem;
+        }
+
+        /* Gallery Section */
+        .gallery {
+            background-color: #f9f5f0;
+        }
+
+        body.dark-mode .gallery {
+            background-color: #241910;
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 20px;
+        }
+
+        .gallery-item {
+            height: 250px;
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            position: relative;
+            cursor: pointer;
+            animation: fadeIn 0.8s ease;
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.1);
+        }
+
+        /* Contact Section */
+        .contact-content {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 50px;
+        }
+
+        .contact-info {
+            animation: fadeInLeft 1s ease;
+        }
+
+        .contact-info h3 {
+            font-size: 1.8rem;
+            margin-bottom: 30px;
+            color: var(--primary);
+        }
+
+        .info-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 15px;
+            margin-bottom: 25px;
+        }
+
+        .info-icon {
+            width: 50px;
+            height: 50px;
+            background-color: rgba(197, 42, 26, 0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--primary);
+            font-size: 20px;
+            flex-shrink: 0;
+        }
+
+        .info-text h4 {
+            margin-bottom: 5px;
+            color: var(--dark);
+        }
+
+        body.dark-mode .info-text h4 {
+            color: var(--light);
+        }
+
+        .social-icons {
+            display: flex;
+            gap: 15px;
+            margin-top: 30px;
+        }
+
+        .social-icon {
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            background-color: var(--primary);
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            font-size: 18px;
+            transition: var(--transition);
+        }
+
+        .social-icon:hover {
+            background-color: var(--primary-dark);
+            transform: translateY(-5px);
+        }
+
+        .map-container {
+            animation: fadeInRight 1s ease;
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            box-shadow: 0 15px 30px var(--shadow);
+            height: 400px;
+        }
+
+        .map-container iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        /* Hours Section */
+        .hours {
+            background-color: #f9f5f0;
+            text-align: center;
+        }
+
+        body.dark-mode .hours {
+            background-color: #241910;
+        }
+
+        .hours-container {
+            max-width: 600px;
+            margin: 0 auto;
+            background-color: var(--card-light);
+            padding: 40px;
+            border-radius: var(--border-radius);
+            box-shadow: 0 10px 30px var(--shadow);
+            animation: fadeInUp 1s ease;
+        }
+
+        body.dark-mode .hours-container {
+            background-color: var(--card-dark);
+        }
+
+        .hours h3 {
+            font-size: 1.8rem;
+            margin-bottom: 30px;
+            color: var(--primary);
+        }
+
+        .hours-list {
+            list-style: none;
+            text-align: left;
+        }
+
+        .hours-list li {
+            display: flex;
+            justify-content: space-between;
+            padding: 15px 0;
+            border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+        }
+
+        body.dark-mode .hours-list li {
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .hours-list li:last-child {
+            border-bottom: none;
+        }
+
+        .status-open {
+            color: #10b981;
+            font-weight: 600;
+        }
+
+        /* Footer */
+        .footer {
+            background-color: var(--dark);
+            color: white;
+            padding: 70px 0 30px;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 40px;
+            margin-bottom: 50px;
+        }
+
+        .footer-logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 28px;
+            margin-bottom: 20px;
+            color: white;
+        }
+
+        .footer-links h4,
+        .footer-contact h4 {
+            margin-bottom: 20px;
+            font-size: 1.3rem;
+            color: var(--secondary);
+        }
+
+        .footer-links ul {
+            list-style: none;
+        }
+
+        .footer-links li {
+            margin-bottom: 10px;
+        }
+
+        .footer-links a {
+            color: #ddd;
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        .footer-links a:hover {
+            color: var(--secondary);
+            padding-left: 5px;
+        }
+
+        .footer-contact p {
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .copyright {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: #aaa;
+            font-size: 0.9rem;
+        }
+
+        /* Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeInLeft {
+            from {
+                opacity: 0;
+                transform: translateX(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        @keyframes fadeInRight {
+            from {
+                opacity: 0;
+                transform: translateX(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+            to {
+                opacity: 1;
+            }
+        }
+
+        /* Lightbox */
+        .lightbox {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.9);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 2000;
+            opacity: 0;
+            visibility: hidden;
+            transition: var(--transition);
+        }
+
+        .lightbox.active {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .lightbox-content {
+            max-width: 90%;
+            max-height: 90%;
+            position: relative;
+        }
+
+        .lightbox-content img {
+            width: 100%;
+            height: auto;
+            border-radius: 10px;
+        }
+
+        .lightbox-close {
+            position: absolute;
+            top: -40px;
+            right: 0;
+            background: none;
+            border: none;
+            color: white;
+            font-size: 30px;
+            cursor: pointer;
+        }
+
+        .lightbox-nav {
+            position: absolute;
+            top: 50%;
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            transform: translateY(-50%);
+            padding: 0 20px;
+        }
+
+        .lightbox-nav button {
+            background: none;
+            border: none;
+            color: white;
+            font-size: 40px;
+            cursor: pointer;
+            opacity: 0.7;
+            transition: var(--transition);
+        }
+
+        .lightbox-nav button:hover {
+            opacity: 1;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 992px) {
+            .about-content,
+            .contact-content {
+                grid-template-columns: 1fr;
+            }
+            
+            .services-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            .footer-content {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            .hero h1 {
+                font-size: 3rem;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .nav-links {
+                position: fixed;
+                top: 80px;
+                left: 0;
+                width: 100%;
+                background-color: var(--light-bg);
+                flex-direction: column;
+                align-items: center;
+                padding: 20px;
+                box-shadow: 0 10px 20px var(--shadow);
+                transform: translateY(-100%);
+                opacity: 0;
+                visibility: hidden;
+                transition: var(--transition);
+                z-index: 999;
+            }
+            
+            body.dark-mode .nav-links {
+                background-color: var(--dark-bg);
+            }
+            
+            .nav-links.active {
+                transform: translateY(0);
+                opacity: 1;
+                visibility: visible;
+            }
+            
+            .mobile-menu-btn {
+                display: block;
+            }
+            
+            .services-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .footer-content {
+                grid-template-columns: 1fr;
+            }
+            
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+            
+            .cta-buttons {
+                flex-direction: column;
+            }
+            
+            .btn {
+                width: 100%;
+                justify-content: center;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .section-title h2 {
+                font-size: 2rem;
+            }
+            
+            .hero h1 {
+                font-size: 2rem;
+            }
+            
+            .menu-items {
+                grid-template-columns: 1fr;
+            }
+            
+            .gallery-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="#" class="logo">
+                <div class="logo-img">AN</div>
+                <div class="logo-text">Al Nemat Restaurant & BBQ</div>
+            </a>
+            
+            <button class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            
+            <button class="theme-toggle" id="themeToggle">
+                <i class="fas fa-moon"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Al Nemat Restaurant & BBQ</h1>
+                <p>Authentic BBQ Taste in the Heart of Multan. Experience the rich, smoky flavors of traditional Pakistani barbecue, grilled to perfection with premium ingredients and decades of culinary expertise.</p>
+                <div class="cta-buttons">
+                    <a href="#menu" class="btn btn-primary"><i class="fas fa-utensils"></i> View Menu</a>
+                    <a href="#contact" class="btn btn-secondary"><i class="fas fa-phone-alt"></i> Order Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-title">
+                <h2>About Us</h2>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Authentic BBQ Flavors Since 1995</h3>
+                    <p>Al Nemat Restaurant and BBQ has been serving the people of Multan with authentic Pakistani barbecue for over two decades. Our secret recipes, passed down through generations, combined with the freshest ingredients, create an unforgettable dining experience.</p>
+                    <p>Located in the heart of Gulgasht Colony, our restaurant is a favorite among families, barbecue lovers, and food enthusiasts who appreciate quality, flavor, and traditional cooking methods.</p>
+                    <p>We specialize in tender, flavorful BBQ items cooked in traditional clay ovens (tandoor) and over open charcoal grills, giving our dishes a distinctive smoky aroma that you won't find anywhere else.</p>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=687&q=80" alt="Al Nemat Restaurant BBQ">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Services</h2>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <h3>Dine-In</h3>
+                    <p>Enjoy our delicious BBQ in our comfortable, family-friendly restaurant with traditional ambiance and excellent service.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-box"></i>
+                    </div>
+                    <h3>Takeout</h3>
+                    <p>Call ahead or order at the counter for quick pickup. Perfect for enjoying our BBQ at home or for office gatherings.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-motorcycle"></i>
+                    </div>
+                    <h3>Delivery</h3>
+                    <p>Get your favorite BBQ items delivered hot and fresh to your doorstep within Gulgasht Colony and surrounding areas.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu" id="menu">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Menu</h2>
+            </div>
+            <div class="menu-container">
+                <div class="menu-categories">
+                    <button class="category-btn active" data-category="all">All Items</button>
+                    <button class="category-btn" data-category="bbq">BBQ Specials</button>
+                    <button class="category-btn" data-category="karahi">Karahi</button>
+                    <button class="category-btn" data-category="fastfood">Fast Food</button>
+                </div>
+                
+                <div class="menu-items">
+                    <!-- BBQ Items -->
+                    <div class="menu-item" data-category="bbq">
+                        <div class="menu-item-img" style="background-image: url('https://images.unsplash.com/photo-1594041680534-e8c8cdebd659?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80');"></div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3>Chicken Tikka</h3>
+                                <span class="price">Rs. 850</span>
+                            </div>
+                            <p>Boneless chicken pieces marinated in traditional spices and grilled in clay oven.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="menu-item" data-category="bbq">
+                        <div class="menu-item-img" style="background-image: url('https://images.unsplash.com/photo-1603360946369-dc9bb6258143?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80');"></div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3>Seekh Kebab</h3>
+                                <span class="price">Rs. 750</span>
+                            </div>
+                            <p>Minced beef mixed with herbs and spices, skewered and grilled over charcoal.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="menu-item" data-category="bbq">
+                        <div class="menu-item-img" style="background-image: url('https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80');"></div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3>Chargah</h3>
+                                <span class="price">Rs. 2200</span>
+                            </div>
+                            <p>Whole chicken marinated in special spices and slow-roasted in tandoor.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Karahi Items -->
+                    <div class="menu-item" data-category="karahi">
+                        <div class="menu-item-img" style="background-image: url('https://www.schweboo.com/beyond/wp-content/uploads/2023/12/chicken-karahi-e1702821016992.jpg');"></div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3>Chicken Karahi</h3>
+                                <span class="price">Rs. 1200</span>
+                            </div>
+                            <p>Chicken cooked in a traditional wok with tomatoes, ginger, and green chilies.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="menu-item" data-category="karahi">
+                        <div class="menu-item-img" style="background-image: url('https://rookiewithacookie.com/wp-content/uploads/2020/03/IMG_2108-1.jpg');"></div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3>Mutton Karahi</h3>
+                                <span class="price">Rs. 1800</span>
+                            </div>
+                            <p>Tender mutton pieces cooked in a rich, spicy gravy with traditional spices.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Fast Food Items -->
+                    <div class="menu-item" data-category="fastfood">
+                        <div class="menu-item-img" style="background-image: url('https://www.puregoldpineapples.com.au/wp-content/uploads/2020/10/aussie-beef-burger.jpg');"></div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3>Beef Burger</h3>
+                                <span class="price">Rs. 350</span>
+                            </div>
+                            <p>Juicy beef patty with fresh vegetables and special sauce in a soft bun.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="menu-item" data-category="fastfood">
+                        <div class="menu-item-img" style="background-image: url('https://i.shgcdn.com/40829c64-80a3-41b5-8429-30de8ce5679c/-/format/auto/-/preview/3000x3000/-/quality/lighter/');"></div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3>Chicken Pizza</h3>
+                                <span class="price">Rs. 900</span>
+                            </div>
+                            <p>12-inch pizza with chicken toppings, mozzarella cheese, and special sauce.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <a href="https://web.facebook.com/p/Al-Nemat-Restaurant-Pizza-Fast-Food-Gulgasht-Branch-61564823349777" target="_blank" class="menu-link">
+                    <i class="fab fa-facebook"></i> View Full Menu on Facebook
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <div class="section-title">
+                <h2>Food Gallery</h2>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="https://www.twotreesproducts.com/wp-content/uploads/2011/04/31-bbq-sante.jpg" alt="BBQ Grill">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://www.bharatmasala.com/wp-content/uploads/2024/07/Gemini_Generated_Image_srixkusrixkusrix.jpeg" alt="Chicken Tikka">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://my5thelement.com/weekend-deliveries/wp-content/uploads/2025/04/mutton-seekh-kebab.jpg" alt="Seekh Kebabs">
+                </div>
+                <div class="gallery-item">
+                    <img src="data:image/jpeg;base64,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" alt="Restaurant Interior">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://media.istockphoto.com/id/472719534/photo/grill.jpg?s=612x612&w=0&k=20&c=-3LPZ4JrPUsI3gche2FvCrwu1Seis1e_AnBuyIWUQNY=" alt="Grilled Meat">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://onestophalal.com/cdn/shop/articles/lahore_karahi-1693344622456_1200x.jpg?v=1693784816" alt="Karahi Dish">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-title">
+                <h2>Contact Us</h2>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Get In Touch</h3>
+                    
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="info-text">
+                            <h4>Address</h4>
+                            <p>6FHF+5MQ, C Block Gulgasht Colony, Multan, Pakistan</p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-phone-alt"></i>
+                        </div>
+                        <div class="info-text">
+                            <h4>Phone</h4>
+                            <p>+92 300 2349363</p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="info-text">
+                            <h4>Email</h4>
+                            <p>yasirjam8@gmail.com</p>
+                        </div>
+                    </div>
+                    
+                    <div class="social-icons">
+                        <a href="#" class="social-icon">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="social-icon">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="social-icon">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="map-container">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3476.1468270501115!2d71.47456227535284!3d30.180377754843648!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x393b35c5c5ac8a35%3A0x3566346274bc1c39!2sGulgasht%20Colony%2C%20Multan%2C%20Punjab%2C%20Pakistan!5e0!3m2!1sen!2s!4v1687585213979!5m2!1sen!2s" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Business Hours -->
+    <section class="hours">
+        <div class="container">
+            <div class="hours-container">
+                <h3>Business Hours</h3>
+                <ul class="hours-list">
+                    <li>
+                        <span>Monday - Thursday</span>
+                        <span>11:00 AM - 12:00 AM</span>
+                    </li>
+                    <li>
+                        <span>Friday - Saturday</span>
+                        <span>11:00 AM - 1:00 AM</span>
+                    </li>
+                    <li>
+                        <span>Sunday</span>
+                        <span>11:00 AM - 12:00 AM</span>
+                    </li>
+                   
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <div class="footer-logo">Al Nemat Restaurant & BBQ</div>
+                    <p>Authentic BBQ Taste in the Heart of Multan. Serving delicious, traditional Pakistani barbecue since 1995.</p>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-contact">
+                    <h4>Contact Info</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> Gulgasht Colony, Multan, Pakistan</p>
+                    <p><i class="fas fa-phone-alt"></i> +92 300 2349363</p>
+                    <p><i class="fas fa-envelope"></i> yasirjam8@gmail.com</p>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2023 Al Nemat Restaurant & BBQ. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" id="lightboxClose">
+            <i class="fas fa-times"></i>
+        </button>
+        
+        <div class="lightbox-nav">
+            <button id="lightboxPrev">
+                <i class="fas fa-chevron-left"></i>
+            </button>
+            <button id="lightboxNext">
+                <i class="fas fa-chevron-right"></i>
+            </button>
+        </div>
+        
+        <div class="lightbox-content">
+            <img id="lightboxImage" src="" alt="">
+        </div>
+    </div>
+
+    <script>
+        // DOM Elements
+        const themeToggle = document.getElementById('themeToggle');
+        const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
+        const navLinks = document.querySelector('.nav-links');
+        const categoryBtns = document.querySelectorAll('.category-btn');
+        const menuItems = document.querySelectorAll('.menu-item');
+        const galleryItems = document.querySelectorAll('.gallery-item');
+        const lightbox = document.getElementById('lightbox');
+        const lightboxImage = document.getElementById('lightboxImage');
+        const lightboxClose = document.getElementById('lightboxClose');
+        const lightboxPrev = document.getElementById('lightboxPrev');
+        const lightboxNext = document.getElementById('lightboxNext');
+        
+        // Theme Toggle
+        function toggleTheme() {
+            document.body.classList.toggle('dark-mode');
+            const icon = themeToggle.querySelector('i');
+            
+            if (document.body.classList.contains('dark-mode')) {
+                icon.classList.remove('fa-moon');
+                icon.classList.add('fa-sun');
+                localStorage.setItem('theme', 'dark');
+            } else {
+                icon.classList.remove('fa-sun');
+                icon.classList.add('fa-moon');
+                localStorage.setItem('theme', 'light');
+            }
+        }
+        
+        // Check for saved theme preference
+        const savedTheme = localStorage.getItem('theme');
+        if (savedTheme === 'dark') {
+            document.body.classList.add('dark-mode');
+            const icon = themeToggle.querySelector('i');
+            icon.classList.remove('fa-moon');
+            icon.classList.add('fa-sun');
+        }
+        
+        // Mobile Menu Toggle
+        function toggleMobileMenu() {
+            navLinks.classList.toggle('active');
+            const icon = mobileMenuBtn.querySelector('i');
+            
+            if (navLinks.classList.contains('active')) {
+                icon.classList.remove('fa-bars');
+                icon.classList.add('fa-times');
+            } else {
+                icon.classList.remove('fa-times');
+                icon.classList.add('fa-bars');
+            }
+        }
+        
+        // Menu Filtering
+        function filterMenu(category) {
+            menuItems.forEach(item => {
+                if (category === 'all' || item.dataset.category === category) {
+                    item.style.display = 'block';
+                    setTimeout(() => {
+                        item.style.opacity = '1';
+                        item.style.transform = 'translateY(0)';
+                    }, 10);
+                } else {
+                    item.style.opacity = '0';
+                    item.style.transform = 'translateY(20px)';
+                    setTimeout(() => {
+                        item.style.display = 'none';
+                    }, 300);
+                }
+            });
+            
+            // Update active button
+            categoryBtns.forEach(btn => {
+                btn.classList.remove('active');
+                if (btn.dataset.category === category) {
+                    btn.classList.add('active');
+                }
+            });
+        }
+        
+        // Gallery Lightbox
+        let currentImageIndex = 0;
+        const galleryImages = Array.from(galleryItems).map(item => {
+            return item.querySelector('img').src;
+        });
+        
+        function openLightbox(index) {
+            currentImageIndex = index;
+            lightboxImage.src = galleryImages[currentImageIndex];
+            lightbox.classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+        
+        function closeLightbox() {
+            lightbox.classList.remove('active');
+            document.body.style.overflow = 'auto';
+        }
+        
+        function navigateLightbox(direction) {
+            currentImageIndex += direction;
+            
+            if (currentImageIndex < 0) {
+                currentImageIndex = galleryImages.length - 1;
+            } else if (currentImageIndex >= galleryImages.length) {
+                currentImageIndex = 0;
+            }
+            
+            lightboxImage.src = galleryImages[currentImageIndex];
+        }
+        
+        // Smooth Scrolling for Navigation Links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    // Close mobile menu if open
+                    if (navLinks.classList.contains('active')) {
+                        toggleMobileMenu();
+                    }
+                    
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+        
+        // Navbar Scroll Effect
+        window.addEventListener('scroll', function() {
+            const navbar = document.querySelector('.navbar');
+            if (window.scrollY > 100) {
+                navbar.style.padding = '10px 0';
+                navbar.style.boxShadow = '0 4px 20px rgba(0, 0, 0, 0.1)';
+            } else {
+                navbar.style.padding = '20px 0';
+                navbar.style.boxShadow = '0 4px 20px var(--shadow)';
+            }
+        });
+        
+        // Initialize animations on scroll
+        function initAnimations() {
+            const animatedElements = document.querySelectorAll('.about-text, .about-image, .service-card, .menu-item, .gallery-item, .contact-info, .map-container, .hours-container');
+            
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.animationPlayState = 'running';
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, {
+                threshold: 0.1
+            });
+            
+            animatedElements.forEach(element => {
+                element.style.animationPlayState = 'paused';
+                observer.observe(element);
+            });
+        }
+        
+        // Event Listeners
+        themeToggle.addEventListener('click', toggleTheme);
+        mobileMenuBtn.addEventListener('click', toggleMobileMenu);
+        
+        categoryBtns.forEach(btn => {
+            btn.addEventListener('click', function() {
+                const category = this.dataset.category;
+                filterMenu(category);
+            });
+        });
+        
+        galleryItems.forEach((item, index) => {
+            item.addEventListener('click', () => openLightbox(index));
+        });
+        
+        lightboxClose.addEventListener('click', closeLightbox);
+        lightboxPrev.addEventListener('click', () => navigateLightbox(-1));
+        lightboxNext.addEventListener('click', () => navigateLightbox(1));
+        
+        // Close lightbox when clicking outside the image
+        lightbox.addEventListener('click', function(e) {
+            if (e.target === lightbox) {
+                closeLightbox();
+            }
+        });
+        
+        // Close lightbox with Escape key
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape' && lightbox.classList.contains('active')) {
+                closeLightbox();
+            }
+        });
+        
+        // Initialize when page loads
+        window.addEventListener('DOMContentLoaded', function() {
+            initAnimations();
+            
+            // Set current time status
+            const now = new Date();
+            const hours = now.getHours();
+            const day = now.getDay();
+            
+            // Update status based on current time
+            const statusElement = document.querySelector('.status-open');
+            if ((day >= 1 && day <= 4 && hours >= 11 && hours < 24) || 
+                (day >= 5 && day <= 6 && hours >= 11 && (hours < 1 || hours >= 0)) ||
+                (day === 0 && hours >= 11 && hours < 24)) {
+                statusElement.textContent = 'Open Now · Closes at 12:00 AM';
+                statusElement.style.color = '#10b981';
+            } else {
+                statusElement.textContent = 'Closed Now · Opens at 11:00 AM';
+                statusElement.style.color = '#ef4444';
+            }
+        });
+    </script>
+</body>
+</html>
